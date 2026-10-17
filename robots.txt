@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-d0ad17d698.b2bhotels.cn/sitemap.xml
